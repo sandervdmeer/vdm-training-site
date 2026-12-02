@@ -89,3 +89,10 @@ document.querySelectorAll('form[data-validate]').forEach((form) => {
     });
   });
 });
+
+// E-mailadres pas in de browser samenstellen, zodat spambots het minder makkelijk oppikken
+document.querySelectorAll('.js-mail').forEach((a) => {
+  const addr = `${a.dataset.u}@${a.dataset.d}`;
+  a.href = `mailto:${addr}`;
+  a.textContent = addr;
+});

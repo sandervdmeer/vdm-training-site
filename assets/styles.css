@@ -496,3 +496,18 @@ fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
   background: linear-gradient(180deg, transparent 55%, rgba(15,17,21,.75) 100%);
   box-shadow: inset 0 0 0 1px rgba(197,160,89,.12);
 }
+
+/* ---------- Volhoudgarantie ---------- */
+.guarantee-head { display: grid; justify-items: center; text-align: center; gap: 16px; max-width: 680px; margin-inline: auto; }
+.guarantee-head .lead { margin-inline: auto; }
+.seal { width: 72px; height: 72px; color: var(--gold); filter: drop-shadow(0 0 18px rgba(197,160,89,.35)); }
+.seal svg { width: 100%; height: 100%; }
+.checklist b { color: var(--signal); font-weight: 600; }
+.guarantee-line {
+  display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
+  font-size: 14px; font-weight: 600; color: var(--gold-light); text-decoration: none;
+}
+.guarantee-line svg { width: 18px; height: 18px; color: var(--gold); }
+.guarantee-line:hover { text-decoration: underline; }
+#garantie { scroll-margin-top: 90px; }
+.js-mail { white-space: nowrap; }
